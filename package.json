@@ -4,11 +4,10 @@
   "main": "index.ts",
   "license": "MIT",
   "scripts": {
-    "dev": "node init && nodemon",
-    "start": "node init && ts-node src/index.ts",
+    "dev": "nodemon",
+    "start": "ts-node src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "server": "npx nodemon src/index.ts",
-    "preinstall": "node dist/setup.js"
+    "server": "npx nodemon src/index.ts"
   },
   "dependencies": {
     "@prisma/client": "^4.16.2",
